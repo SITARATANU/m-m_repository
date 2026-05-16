@@ -1,3 +1,4 @@
+print("hello")
 for i in range(5);
    print(i)
 fruits = ["appile","mango"."banana"]
